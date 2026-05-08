@@ -46,4 +46,4 @@ output/
 venv/
 
 # shell
-*.sh
+**/*.sh
