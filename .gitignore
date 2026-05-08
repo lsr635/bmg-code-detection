@@ -44,3 +44,6 @@ output/
 .env
 .venv/
 venv/
+
+# shell
+*.sh
