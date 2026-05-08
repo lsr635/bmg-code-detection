@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Notebook and editor
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Markdown folders
+**/markdown/
+
+# Data / artifacts
+data/
+models/
+results/
+mlp_features/
+scalers/
+output/
+
+# Model and array files
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.npy
+*.npz
+
+# Tabular outputs
+*.csv
+
+# Optional env files
+.env
+.venv/
+venv/
